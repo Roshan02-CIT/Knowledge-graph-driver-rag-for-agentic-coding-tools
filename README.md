@@ -1,0 +1,2 @@
+# Knowledge-graph-driver-rag-for-agentic-coding-tools
+Reduce output tokens by ≥55% vs. chunk-based RAG using Search-R1/R1-Searcher as baselines. Build an RKAG from ASTs, call graphs, and docstrings using tree-sitter and CodeBERT/UniXcoder. Implement hybrid KAG+PPR retrieval and a dynamic token-budget agent (≤3 hops). Validate on the NammaYatri codebase using EM, F1, token efficiency, targeting +4% EM
